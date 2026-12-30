@@ -4,7 +4,7 @@ cv:
   email: yura.song@ulb.be
   location: Brussels, Belgium
   image: ""
-  summary: >-
+  summary: >
     I study how molecular signals and the spatial organisation of skin cells
     influence cell competition during the earliest stages of cutaneous squamous
     cell carcinoma. At the Laboratory of Stem Cells and Cancer at Université libre
@@ -15,19 +15,22 @@ cv:
   social_networks:
     - network: GitHub
       username: yurasong
+
     - network: LinkedIn
       username: yurasong
+
     - network: Google Scholar
       username: XzRSQFYAAAAJ
 
   sections:
+
     Education:
-      - institution: Université libre de Bruxelles
+      - institution: Université Libre de Bruxelles
         location: Brussels, Belgium
         area: Medical and Pharmaceutical Science (Medicine), Faculty of Medicine
         studyType: PhD
-        start_date: "2018-03"
-        end_date: "2026-04"
+        start_date: 2018-03
+        end_date: 2026-04
         highlights:
           - "Laboratory of Stem Cells and Cancer, supervised by Prof. Cédric Blanpain."
           - "Thesis: Deciphering the gene regulatory network and cell states induced by mechanical stress and oncogene in glandular epithelia"
@@ -37,10 +40,10 @@ cv:
 
       - institution: Ewha Womans University
         location: Seoul, South Korea
-        area: Biochemistry, College of Medicine
+        area: Biochemistry
         studyType: MSc
-        start_date: "2016-03"
-        end_date: "2018-02"
+        start_date: 2016-03
+        end_date: 2018-02
         highlights:
           - "Joint programme with the National Cancer Center, South Korea. Supervised by Hyung-Lae Kim."
           - "Thesis: Analysis of inconsistent mutation calls for cell lines in next generation sequencing databases"
@@ -50,8 +53,8 @@ cv:
         location: Seoul, South Korea
         area: Systems Biomedical Science
         studyType: BSc
-        start_date: "2012-03"
-        end_date: "2015-08"
+        start_date: 2012-03
+        end_date: 2015-08
         highlights:
           - "Double concentration in bioengineering and bioinformatics. Graduated with honours in 3.5 years."
           - "Thesis: Identification of functional nucleotide and haplotype variants in the promoter of FGB gene"
@@ -76,7 +79,7 @@ cv:
         highlights:
           - "Hosted by Prof. Cédric Blanpain at the Laboratory of Stem Cells and Cancer, Université libre de Bruxelles (ULB)."
           - "I use spatial transcriptomics and single-cell multi-omics to study how neighbouring skin cells influence one another."
-
+      
       - company: Laboratory of Stem Cells and Cancer, Université libre de Bruxelles
         position: Postdoctoral Researcher
         location: Brussels, Belgium
@@ -115,224 +118,32 @@ cv:
         end_date: "2015-03"
         summary: Supervised by Prof. Chaeyoung Lee.
 
-    # Selected publications. Dates refer to journal issues.
     Publications:
       - title: Innate immunity and the NF-κB pathway control prostate stem cell plasticity, reprogramming and tumor initiation
         publisher: Nature Cancer
-        releaseDate: September 2025
-        url: https://doi.org/10.1038/s43018-025-00994-3
-        summary: >-
-          Shared first author with C. Jiang. Cover article highlighted in a Research
-          Briefing. Published online in June 2025.
+        releaseDate: June 2025
+        url: https://www.nature.com/articles/s43018-025-00994-3
+        summary: Cover article on prostate stem-cell plasticity and tumour initiation.
 
       - title: Collagen signaling and matrix stiffness regulate multipotency in glandular epithelial stem cells in mice
         publisher: Nature Communications
         releaseDate: December 2024
-        url: https://doi.org/10.1038/s41467-024-54843-5
-        summary: Shared first author with C. Jiang and A. Centonze. Volume 15, article 10482.
+        url: https://www.nature.com/articles/s41467-024-54843-5
 
       - title: Dynamic regulation of tissue fluidity controls skin repair during wound healing
         publisher: Cell
         releaseDate: September 2024
-        url: https://doi.org/10.1016/j.cell.2024.07.031
-        summary: Sarate RM, Hochstetter J, Valet M, Hallou A, Song Y, … Simons BD, Blanpain C.
-
-      - title: The extracellular matrix dictates regional competence for tumour initiation
-        publisher: Nature
-        releaseDate: November 2023
-        url: https://doi.org/10.1038/s41586-023-06740-y
-        summary: Bansaccal N, Vieugue P, Sarate R, Song Y, … Sifrim A, Blanpain C. 623, 828–835.
-
-      - title: Pharmacological targeting of netrin-1 inhibits EMT in cancer
-        publisher: Nature
-        releaseDate: August 2023
-        url: https://doi.org/10.1038/s41586-023-06372-2
-        summary: Lengrand J, Pastushenko I, Vanuytven S, Song Y, … Blanpain C. 620, 402–408.
+        url: https://www.cell.com/cell/fulltext/S0092-8674(24)00825-0
 
       - title: Cell type and stage specific transcriptional, chromatin and cell-cell communication landscapes in the mammary gland
         publisher: Heliyon
         releaseDate: July 2023
-        url: https://doi.org/10.1016/j.heliyon.2023.e17842
-        summary: Shared first author with M. Fioramonti. Volume 9, article e17842.
+        url: https://www.cell.com/heliyon/fulltext/S2468-1734(23)00001-2
 
       - title: Fat1 deletion promotes hybrid EMT state, tumour stemness and metastasis
         publisher: Nature
-        releaseDate: January 2021
-        url: https://doi.org/10.1038/s41586-020-03046-1
-        summary: Pastushenko I, Mauri F, Song Y, … Blanpain C. 589, 448–455. Published online in December 2020.
-
-      - title: Heterotypic cell–cell communication regulates glandular stem cell multipotency
-        publisher: Nature
-        releaseDate: August 2020
-        url: https://doi.org/10.1038/s41586-020-2632-y
-        summary: Centonze A, Lin S, Tika E, Sifrim A, Fioramonti M, Malfait M, Song Y, … Voet T, Blanpain C. 584, 608–613.
-
-    Fellowships, Grants and Scholarships:
-      - company: Fonds de la Recherche Scientifique (F.R.S.–FNRS)
-        position: Research Fellowship
-        start_date: "2026-10"
-        end_date: "2029-09"
-
-      - company: Fonds de la Recherche Scientifique (F.R.S.–FNRS)
-        position: Télévie Grant
-        start_date: "2019-03"
-        end_date: "2023-03"
-
-      - company: Université libre de Bruxelles
-        position: Fonds Erasme
-        start_date: "2018-03"
-        end_date: "2019-03"
-
-      - company: Korea Student Aid Foundation (KOSAF)
-        position: Full Government Scholarship
-        start_date: "2014-04"
-        end_date: "2015-08"
-
-    Invited Lectures:
-      - title: Innate immunity and the NF-κB pathway control prostate stem cell plasticity, reprogramming and tumor initiation
-        publisher: Soongsil University, Seoul, South Korea
-        releaseDate: November 2026
-        summary: Graduate School, Department of Bioinformatics lecture series. Invited by Prof. Junil Kim.
-
-      - title: Innate immunity and the NF-κB pathway control prostate stem cell plasticity, reprogramming and tumor initiation
-        publisher: Korea University, Seoul, South Korea (online)
-        releaseDate: October 2025
-        summary: College of Medicine, Lecture Series IV. Invited by Prof. Hyunji Lee.
-
-    Talks and Conference Presentations:
-      - title: "Mapping cellular neighbourhoods with supercomputing: spatial transcriptomics of early cancer-associated changes in skin"
-        publisher: Belgian Supercomputing Day, Brussels, Belgium
-        releaseDate: November 2026
-        summary: Selected talk.
-
-      - title: Innate immunity and the NF-κB pathway control prostate stem cell plasticity, reprogramming and tumor initiation
-        publisher: Institute for Basic Science (IBS), Daejeon, South Korea
-        releaseDate: November 2026
-        summary: Invited by Dr. Bon-Kyoung Koo.
-
-      - title: Innate immunity and the NF-κB pathway control prostate stem cell plasticity, reprogramming and tumor initiation
-        publisher: Kim Lab, McGill University, Montréal, Canada
-        releaseDate: August 2026
-        summary: Invited by Prof. Dae-Kyum Kim.
-
-      - title: Innate immunity and the NF-κB pathway control prostate stem cell plasticity, reprogramming and tumor initiation
-        publisher: BACR Annual Meeting, Leuven, Belgium
-        releaseDate: September 2025
-        summary: Selected abstract.
-
-      - title: Innate immunity and the NF-κB pathway control prostate stem cell plasticity, reprogramming and tumor initiation
-        publisher: Biological Research Information Center (BRIC), South Korea (online)
-        releaseDate: August 2025
-
-      - title: Innate immunity and the NF-κB pathway control prostate stem cell plasticity, reprogramming and tumor initiation
-        publisher: Chungnam National University, Daejeon, South Korea (online)
-        releaseDate: July 2025
-        summary: Invited by Prof. In-Soo Kim, Department of Pharmacology.
-
-      - title: Collagen signaling and matrix stiffness regulate multipotency in glandular epithelial stem cells in mice
-        publisher: Biological Research Information Center (BRIC), South Korea (online)
-        releaseDate: January 2025
-
-      - title: Collagen signalling and matrix stiffness regulate multipotency in glandular epithelial stem cells
-        publisher: BeSSCR, Brussels, Belgium
-        releaseDate: November 2023
-        summary: Selected abstract.
-
-      - title: NR2F2 controls malignant squamous cell carcinoma state by promoting stemness and invasion and repressing differentiation
-        publisher: Europe-Korea Conference on Science and Technology (EKC), Munich, Germany
-        releaseDate: August 2023
-
-      - title: Defining the cellular and molecular mechanisms of tissue repair upon lineage ablation in the skin epidermis
-        publisher: Soongsil University, Seoul, South Korea
-        releaseDate: March 2023
-        summary: Invited by Prof. Chaeyoung Lee.
-
-      - title: Fat1 deletion promotes hybrid EMT state, tumour stemness and metastasis
-        publisher: Centre for Genome Engineering, IBS, South Korea
-        releaseDate: March 2023
-        summary: Invited by Dr. Hee-Tak Lee.
-
-      - title: NR2F2 controls malignant squamous cell carcinoma state by promoting stemness and invasion and repressing differentiation
-        publisher: K-bioX, South Korea and USA
-        releaseDate: November 2022
-
-      - title: NR2F2 controls malignant squamous cell carcinoma state by promoting stemness and invasion and repressing differentiation
-        publisher: Korean Scientists and Engineers Association in Belgium
-        releaseDate: November 2022
-
-      - title: Fat1 deletion promotes hybrid EMT state, tumour stemness and metastasis
-        publisher: Korean Canadian Scientists of Toronto, Canada (online)
-        releaseDate: August 2021
-
-      - title: Mechanisms regulating tumour transition states
-        publisher: Soongsil University, Seoul, South Korea
-        releaseDate: March 2020
-
-      - title: Clinical implications of proliferation activity in T1 or T2 male gastric cancer patients
-        publisher: National Cancer Center, South Korea
-        releaseDate: December 2015
-
-    Academic Leadership and Service:
-      - company: RSG Belgium
-        position: Vice President
-        location: Belgium
-        start_date: "2025-09"
-        end_date: present
-        summary: Organise scientific events and outreach activities.
-        highlights:
-          - "Co-hosted Beerformatics in Leuven (March and November 2026), Brussels (April 2026) and Antwerp (May 2026)."
-          - "Served on the BioHackathon jury in Leuven in September 2025."
-
-      - company: Bioinformatics Forum, Université libre de Bruxelles and Institut Jules Bordet
-        position: Organising Committee Member
-        location: Brussels, Belgium
-        start_date: "2025-01"
-        end_date: present
-        summary: Co-organise workshops for wet-lab scientists on analysing single-cell transcriptomic and spatial data.
-
-    Conference Organisation and Chairing:
-      - company: Europe-Korea Conference on Science and Technology (EKC)
-        position: Conference Executive Board Member
-        start_date: "2021"
-        end_date: "2025"
-        highlights:
-          - "January–August 2025 · Vienna, Austria. Programme Division Chair for Medical Science and Engineering, Verein der koreanischen Wissenschaftler und Ingenieure in Österreich."
-          - "February–August 2024 · Coventry, UK. Registration Committee member and Session Chair for Life Science and Health, The Korean Scientists and Engineers Association in the UK."
-          - "February–August 2023 · Munich, Germany. Registration Committee member, Verein Koreanischer Naturwissenschaftler und Ingenieure in der BRD e.V."
-          - "February–July 2022 · Marseille, France. Registration Committee member and organiser of the Summer Science School for Kids, Association des Scientifiques Coréens en France."
-          - "February–October 2021 · Registration Committee member."
-
-      - company: ULB Single-Cell Meetup
-        position: Co-host
-        location: Brussels, Belgium
-        date: "2021-06"
-        summary: Organised the meetup with Dr. Sumeet Pal Singh at IRIBHM, Université libre de Bruxelles.
-
-    Student Supervision and Mentoring:
-      - company: KU Leuven
-        position: PhD Co-supervisor
-        start_date: "2026-08"
-        end_date: present
-        summary: Co-supervise one PhD student with Dr. Joran Michiels.
-
-      - company: Université libre de Bruxelles
-        position: Bachelor's Student Supervisor
-        start_date: "2026-07"
-        end_date: "2026-09"
-        summary: Supervised one bachelor’s student.
-
-      - company: International School of Brussels and Université libre de Bruxelles
-        position: Secondary School Student Supervisor
-        start_date: "2025-06"
-        end_date: "2025-07"
-        summary: Supervised one secondary school student.
-
-      - company: National Cancer Center
-        position: Student Mentor
-        location: South Korea
-        start_date: "2015-07"
-        end_date: "2018-02"
-        summary: Mentored six student interns.
+        releaseDate: December 2020
+        url: https://www.nature.com/articles/s41586-020-03046-1
 
     Skills:
       - name: Single-cell and Spatial Omics
@@ -376,11 +187,11 @@ cv:
       - name: English
         summary: Bilingual proficiency. Qualified Korean–English translator.
 
-      - name: Mandarin Chinese
-        summary: Limited working proficiency. High school diploma with a concentration in Chinese.
-
       - name: French
         summary: Intermediate proficiency (DELF B1). Completed the PhD in French at ULB.
+
+      - name: Mandarin Chinese
+        summary: Limited working proficiency. High school diploma with a concentration in Chinese.
 
       - name: Italian
         summary: Basic proficiency
@@ -427,48 +238,13 @@ cv:
 
     Certificates:
       - name: DELF B1
-        date: "2023-06"
+        date: 2023-06
         issuer: Alliance Française
 
-      - name: Qualified Korean–English Translator
-        date: "2014-07"
+      - name: Qualified Translator (KOR-ENG)
+        date: 2014-07
         issuer: Korean Society of Translators
 
       - name: High School Diploma with a Concentration in Chinese
         date: "2012-02"
         issuer: Gwacheon Foreign Language High School
-
-    Translation from English to Korean:
-      - company: Biotasker
-        position: Medical Translator
-        location: UK (remote)
-        start_date: "2022-07"
-        end_date: "2023-07"
-        summary: Translated a medical brochure and a clinical trial report.
-
-      - company: Embry-Riddle Aeronautical University
-        position: Translator
-        location: Seoul, South Korea
-        date: "2017-10"
-        summary: Provided translation for a campus open day.
-
-      - company: Eunsan Civil Engineering Corporate
-        position: Translator
-        location: South Korea (remote)
-        start_date: "2013-03"
-        end_date: "2014-06"
-        summary: Translated official documents for subcontractors in Vietnam and Libya.
-
-    Additional Experience:
-      - company: Hôpital Erasme
-        position: Volunteer Researcher
-        location: Brussels, Belgium
-        start_date: "2020-04"
-        end_date: "2021-05"
-        summary: Provided data entry and IT support for the COVID-19 Diagnosis Platform.
-
-      - company: Career Development Department, Soongsil University
-        position: Career Adviser
-        location: Seoul, South Korea
-        start_date: "2016-11"
-        end_date: "2018-02"
